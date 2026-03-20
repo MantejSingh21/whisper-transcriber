@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Audio files and transcripts (user data)
+*.txt
+!README.md
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.webm
+*.mp4
+*.mpeg
+*.mpga
+*.oga
+*.opus
+
+# Whisper model cache
+*.pt
